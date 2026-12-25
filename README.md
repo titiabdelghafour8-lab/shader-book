@@ -1,3 +1,6 @@
+!!!!!!!DISCLAIMER: AI GENERATED 
+
+
 # Paint with Functions
 
 A book on shaders, from the math side: 44 chapters, from your first pixel to the zeros of the zeta function. Work in progress.
