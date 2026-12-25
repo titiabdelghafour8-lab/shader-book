@@ -1,0 +1,1 @@
+{"mesh": "sphere", "instances": 400, "blend": "add", "depthWrite": false, "cull": false, "clear": [0.0, 0.0, 0.0]}

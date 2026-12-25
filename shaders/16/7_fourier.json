@@ -1,0 +1,1 @@
+{"textures": {"photo": "lake.jpg"}, "passes": [{"name": "7_rows", "uniform": "rows"}, {"name": "7_columns", "uniform": "freqs"}, {"name": "7_back", "uniform": "half_back"}]}

@@ -1,0 +1,1 @@
+{"mesh": "grid", "points": true, "instances": 25, "blend": "add", "depthWrite": false, "cull": false, "clear": [0.02, 0.02, 0.04]}

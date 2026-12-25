@@ -1,0 +1,1 @@
+{"passes": [{"name": "2_depth", "uniform": "shadowMap"}, {"name": "3_probes", "uniform": "first"}, {"name": "3_bounce", "uniform": "probes"}]}
